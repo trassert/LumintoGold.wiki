@@ -2,7 +2,7 @@
 
 ## Начало:  
 1. Команды вводить по очереди  
-2. Термукс скачивать с FDroid: f-droid.org/packages/com.termux  
+2. Термукс скачивать с FDroid: https://f-droid.org/packages/com.termux  
 
 ## Команды в термуксе для установки  
 `pkg update -y`  
